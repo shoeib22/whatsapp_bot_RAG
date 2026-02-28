@@ -1,0 +1,104 @@
+{
+  "doc_id": "xerovolt_001",
+  "title": "Corporate Hierarchy: Qube & Xerovolt Relationship",
+  "category": "Corporate",
+  "keywords": ["Qube", "Xerovolt", "parent company", "hardware brand", "distribution", "home automation modules"],
+  "content": "Xerovolt is the specialized inventive hardware brand that designs and manufactures advanced home automation modules, including ESP32-S3 IR arrays and smart control systems. Qube acts as the parent company and primary sales and distribution entity for all Xerovolt products. This structure ensures innovative hardware backed by centralized service and ecosystem support.",
+  "metadata": {
+    "brand": "Qube/Xerovolt",
+    "department": "Corporate",
+    "retrieval_priority": 1
+  }
+}
+
+{
+  "doc_id": "xerovolt_001",
+  "title": "Corporate Hierarchy: Qube & Xerovolt",
+  "category": "Corporate",
+  "keywords": ["Qube", "Xerovolt", "parent company", "distribution", "hardware brand"],
+  "content": "Xerovolt designs and manufactures advanced home automation hardware such as ESP32-S3 IR arrays and smart control systems. Qube operates as the parent company and manages sales, distribution, service, and ecosystem integration for all Xerovolt products.",
+  "metadata": {
+    "brand": "Qube/Xerovolt",
+    "type": "Corporate"
+  }
+}
+{
+  "doc_id": "xerovolt_003",
+  "title": "Internet Requirement for Smart Home",
+  "category": "Connectivity",
+  "keywords": ["internet", "remote control", "offline mode", "router", "Wi-Fi"],
+  "content": "An active internet connection is required for remote access and app-based control outside the home. Local automation rules and physical switches continue functioning offline, but remote features depend on home internet connectivity.",
+  "metadata": {
+    "source": "FAQ Q2-3"
+  }
+}
+{
+  "doc_id": "xerovolt_004",
+  "title": "Smart Home Security & Encryption",
+  "category": "Security",
+  "keywords": ["encryption", "secure communication", "data protection", "privacy"],
+  "content": "Xerovolt smart systems use modern encrypted communication protocols to protect user data and device control. Professional installation by Qube and strong passwords ensure a secure and private automation environment.",
+  "metadata": {
+    "source": "FAQ Q4"
+  }
+}
+{
+  "doc_id": "xerovolt_005",
+  "title": "Power Backup & Recovery",
+  "category": "Power",
+  "keywords": ["power cut", "UPS", "inverter", "generator", "state restore"],
+  "content": "Xerovolt devices require electricity to function. During power outages, devices go offline unless backup power like UPS, inverter, or generator is installed. Most modules automatically restore their last state once power returns.",
+  "metadata": {
+    "source": "FAQ Q5, Q28"
+  }
+}
+{
+  "doc_id": "xerovolt_006",
+  "title": "Manual Switch Redundancy",
+  "category": "Hardware Safety",
+  "keywords": ["manual control", "physical switch", "fail safe"],
+  "content": "Xerovolt automation supplements manual control rather than replacing it. Physical switches continue functioning traditionally even if the app or automation system fails.",
+  "metadata": {
+    "source": "FAQ Q6"
+  }
+}
+{
+  "doc_id": "xerovolt_007",
+  "title": "Professional Installation by Qube",
+  "category": "Installation",
+  "keywords": ["installation service", "wiring", "configuration", "training"],
+  "content": "Qube provides professional installation including wiring, software configuration, testing, and on-site user training to ensure smooth operation of Xerovolt systems.",
+  "metadata": {
+    "source": "FAQ Q7"
+  }
+}
+{
+  "doc_id": "xerovolt_008",
+  "title": "Retrofit & Existing Home Compatibility",
+  "category": "Installation",
+  "keywords": ["retrofit", "wireless module", "existing home", "no renovation"],
+  "content": "Xerovolt retrofit modules allow automation in existing homes without major renovations. Wireless systems can be installed with minimal structural modification.",
+  "metadata": {
+    "source": "FAQ Q8-9"
+  }
+}
+{
+  "doc_id": "xerovolt_009",
+  "title": "Lighting Dimming & RGB Control",
+  "category": "Lighting",
+  "keywords": ["dimmer module", "RGB lights", "color change", "compatible bulbs"],
+  "content": "Xerovolt supports dimming and RGB color lighting. Dimming requires compatible dimmer modules and bulbs. RGB functionality requires smart color-capable lights; standard bulbs cannot change colors.",
+  "metadata": {
+    "source": "FAQ Q23, Q25"
+  }
+}
+{
+  "doc_id": "xerovolt_010",
+  "title": "AC & Climate Automation",
+  "category": "Climate Control",
+  "keywords": ["smart IR controller", "thermostat", "inverter AC", "temperature control"],
+  "content": "Xerovolt automates air conditioners using smart IR controllers or thermostats. Users can remotely control power, temperature, and operating modes. IR controllers are compatible with most traditional and inverter AC models.",
+  "metadata": {
+    "source": "FAQ Q31, Q36"
+  }
+}
